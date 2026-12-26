@@ -8,7 +8,7 @@
 
 - Package Manager 显示名：`Inspector Groups`
 - 包名：`com.yvsim.inspector-groups`
-- 当前版本：`1.0.0`
+- 当前版本：`1.0.1`
 - Runtime 程序集与命名空间：`Yvsim.InspectorGroups`
 - Editor 程序集与命名空间：`Yvsim.InspectorGroups.Editor`
 - 许可：MIT
@@ -16,13 +16,13 @@
 
 ## 安装
 
-当前源码版本为 `1.0.0`，最低 Unity 2021.3。
+当前源码版本为 `1.0.1`，最低 Unity 2021.3。
 
 在 **Window > Package Manager > + > Add package from disk...** 中选择本包根目录的 `package.json`。本包不依赖其他 Yvsim 包。
 
 也可把完整包目录（含 `.meta`）放入项目 `Packages/com.yvsim.inspector-groups`，由 Unity 作为 embedded package 加载。
 
-本包提供本地源码、Git 和 OpenUPM 安装方式；固定版本使用 `1.0.0`，具体步骤见下文。
+本包提供本地源码、Git 和 OpenUPM 安装方式；固定版本使用 `1.0.1`，具体步骤见下文。
 
 ## 目录结构
 
@@ -800,7 +800,7 @@ public class Example : MonoBehaviour
 https://github.com/liuyan7669/com.yvsim.inspector-groups.git#main
 ```
 
-此地址跟随 main 分支。需要固定 1.0.0 源码时，将 `#main` 改为 `#v1.0.0`；Unity 官方依赖仍按 package.json 解析。
+此地址跟随 main 分支。需要固定 1.0.1 源码时，将 `#main` 改为 `#v1.0.1`；Unity 官方依赖仍按 package.json 解析。
 
 ## 从 OpenUPM 安装
 
@@ -810,12 +810,12 @@ https://github.com/liuyan7669/com.yvsim.inspector-groups.git#main
 - URL：`https://package.openupm.com`
 - Scope：`com.yvsim`
 
-然后在 Package Manager 中通过 Add package by name 输入 `com.yvsim.inspector-groups`，版本填 `1.0.0`。也可从 My Registries 中选择本包。声明的 Yvsim 依赖由 OpenUPM 解析，Unity 官方依赖仍由 Unity 注册表提供。
+然后在 Package Manager 中通过 Add package by name 输入 `com.yvsim.inspector-groups`，版本填 `1.0.1`。也可从 My Registries 中选择本包。声明的 Yvsim 依赖由 OpenUPM 解析，Unity 官方依赖仍由 Unity 注册表提供。
 
 如果已安装 OpenUPM CLI，可在工程根目录执行：
 
 ```sh
-openupm add com.yvsim.inspector-groups@1.0.0
+openupm add com.yvsim.inspector-groups@1.0.1
 ```
 
 [OpenUPM 包页面](https://openupm.com/packages/com.yvsim.inspector-groups/)
