@@ -1,5 +1,9 @@
 # Changelog
 
+## 未发布
+
+- 补全三个编辑器图标的 Sprite 标识及 Standalone、Android、WebGL 导入配置，保留原有 GUID。
+
 ## [1.0.0]
 
 首次发布。
